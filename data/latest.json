@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:09:56Z",
+  "generatedAt": "2026-12-11T10:45:43Z",
   "performers": [
     {
       "id": "hanadayuuichirou",
@@ -3409,6 +3409,73 @@
       "rerunOfBroadcastID": null
     },
     {
+      "id": "broadcast-2026-12-18",
+      "date": "2026-12-18T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [
+        "あら",
+        "はにわなダンス"
+      ],
+      "resultNote": "お友達と一緒に♪あら どこだ、「やぎさんゆうびん」は♪はにわなダンス、からだ☆ダンダン、他\n♪あら\n♪はにわなダンス",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261218",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2026-12-17",
+      "date": "2026-12-17T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [
+        "いっぽんばしこちょこちょ",
+        "くるくるくるっ"
+      ],
+      "resultNote": "本放送 お友達と一緒に♪いっぽんばしこちょこちょ、♪くるくるくるっ、なんだっけ?!、他\n♪いっぽんばしこちょこちょ\n♪くるくるくるっ",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261217",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2026-12-16",
+      "date": "2026-12-16T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [
+        "おはよう!"
+      ],
+      "resultNote": "本放送 お友達と一緒に♪おはよう!、おえかきクレッピー、からだ☆ダンダン、他\n♪おはよう!",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261216",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2026-12-15",
+      "date": "2026-12-15T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [
+        "グーチョキパーでなにつくろう"
+      ],
+      "resultNote": "本放送 お友達と一緒に♪グーチョキパーでなにつくろう、さすらえ!ポーズマン、からだ☆ダンダン、他\n♪グーチョキパーでなにつくろう",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261215",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2026-12-14",
+      "date": "2026-12-14T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [
+        "きらきら星"
+      ],
+      "resultNote": "本放送 お友達と一緒に♪きらきら星、ファンファンコロリンパ、からだ☆ダンダン、他\n♪きらきら星",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261214",
+      "rerunOfBroadcastID": null
+    },
+    {
       "id": "broadcast-2026-12-12",
       "date": "2026-12-12T00:00:00Z",
       "title": "",
@@ -3476,11 +3543,18 @@
       "id": "broadcast-2026-12-07",
       "date": "2026-12-07T00:00:00Z",
       "title": "",
-      "performerNames": [],
-      "songTitles": [
-        "ねこ"
+      "performerNames": [
+        "まや姉",
+        "ゆういちろう兄",
+        "アン姉",
+        "ファンターネ!",
+        "和夢兄"
       ],
-      "resultNote": "お友達と一緒に♪ねこ ときどき ライオン、ファンファンコロリンパ、からだ☆ダンダン、他\n♪ねこ",
+      "songTitles": [
+        "ねこ",
+        "きんらきらぽん"
+      ],
+      "resultNote": "本放送 → 管理人のTweet Now!\n♪ねこ\n♪きんらきらぽん\n●歌コーナー:♪ねこ ときどき ライオン(Y♪M♪WJ ルチータ) @新スタジオ\n●ファンターネ!:ルチータが砂浜に作った絵を崩した犯人を、名探偵やころが捜査の回(仮題)\n●ファンファンコロリンパ:YMWJ みもも 約26人のお友達 サイコロを投げて出た面に描かれている絵と同じ動きをする\n●ぱくぱくるんるん:男の子とお母さんとお父さんと弟 ●インターミッション:らいおん New",
       "isSpecialEpisode": false,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20261207",
       "rerunOfBroadcastID": null
@@ -5491,7 +5565,7 @@
         "赤いやねの家(Mソロアニメ",
         "カモカモネ"
       ],
-      "resultNote": "本放送 → 管理人のTweet\n♪むしとりあそび\n♪ガリダリシュッポン!\n♪ふねでぼうけん\n♪やころ\n♪ルチータ\n♪ニャニュニョのてんきよほう\n♪ぱんぱかぱんぱんぱーん\n♪赤いやねの家(Mソロアニメ\n♪カモカモネ\n●森の中で遊んじゃおう(仮題) WJ 約15人の自由な服装の男の子女の子達と @北海道北広島市の認定こども園\n●歌コーナー:♪ガリダリシュッポン!(Y♪M♪WJ MV)\n●今日はどんな歌かな?ファンターネ!(アニメ) 〜 ♪ふねでぼうけん みもも♪やころ♪ルチータ♪ 再(2024/09/21(土))\n●おじいちゃんおばあちゃんといっしょ:お爺さんとお婆さんと女の子と男の子 部屋の中でタオルに乗って遊ぶ\n●歌コーナー:♪ニャニュニョのてんきよほう ♪ぱんぱかぱんぱんぱーん ♪赤いやねの家(Mソロアニメ) ♪カモカモネ\n●インターミッション:らーてる New",
+      "resultNote": "本放送 → 管理人のTweet → 感想@アメブロ\n♪むしとりあそび\n♪ガリダリシュッポン!\n♪ふねでぼうけん\n♪やころ\n♪ルチータ\n♪ニャニュニョのてんきよほう\n♪ぱんぱかぱんぱんぱーん\n♪赤いやねの家(Mソロアニメ\n♪カモカモネ\n●森の中で遊んじゃおう(仮題) WJ 約15人の自由な服装の男の子女の子達と @北海道北広島市の認定こども園\n●歌コーナー:♪ガリダリシュッポン!(Y♪M♪WJ MV)\n●今日はどんな歌かな?ファンターネ!(アニメ) 〜 ♪ふねでぼうけん みもも♪やころ♪ルチータ♪ 再(2024/09/21(土))\n●おじいちゃんおばあちゃんといっしょ:お爺さんとお婆さんと女の子と男の子 部屋の中でタオルに乗って遊ぶ\n●歌コーナー:♪ニャニュニョのてんきよほう ♪ぱんぱかぱんぱんぱーん ♪赤いやねの家(Mソロアニメ) ♪カモカモネ\n●インターミッション:らーてる New",
       "isSpecialEpisode": false,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20260808",
       "rerunOfBroadcastID": null
