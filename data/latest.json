@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:25:05Z",
+  "generatedAt": "2026-12-17T01:41:31Z",
   "performers": [
     {
       "id": "hanadayuuichirou",
@@ -3398,6 +3398,56 @@
   ],
   "broadcasts": [
     {
+      "id": "broadcast-2026-12-23",
+      "date": "2026-12-23T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [
+        "ぎゅーっはかせ"
+      ],
+      "resultNote": "本放送 お友達と一緒に♪ぎゅーっはかせ、おえかきクレッピー、からだ☆ダンダン、他\n♪ぎゅーっはかせ",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261223",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2026-12-22",
+      "date": "2026-12-22T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [
+        "ありがとうの花"
+      ],
+      "resultNote": "本放送 お友達と一緒に♪ありがとうの花、さすらいのポーズマン、からだ☆ダンダン、他\n♪ありがとうの花",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261222",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2026-12-21",
+      "date": "2026-12-21T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [
+        "げんき・元気"
+      ],
+      "resultNote": "本放送 お友達と一緒に♪げんき・元気、ファンファンコロリンパ、からだ☆ダンダン、他\n♪げんき・元気",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261221",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2026-12-20",
+      "date": "2026-12-20T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [],
+      "resultNote": "16:30〜17:00 おかあさんといっしょ「うたのリクエスト 冬スペシャル」 再(2024/01/29(月))",
+      "isSpecialEpisode": true,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261220",
+      "rerunOfBroadcastID": "broadcast-2024-01-29"
+    },
+    {
       "id": "broadcast-2026-12-19",
       "date": "2026-12-19T00:00:00Z",
       "title": "",
@@ -3495,7 +3545,7 @@
         "ぎゅーっはかせ",
         "のりまきペラパリおんど"
       ],
-      "resultNote": "お友達と一緒に♪ぎゅーっはかせ、「やぎさんゆうびん」は♪♪のりまきペラパリおんど、他\n♪ぎゅーっはかせ\n♪のりまきペラパリおんど",
+      "resultNote": "本放送 お友達と一緒に♪ぎゅーっはかせ、「やぎさんゆうびん」は♪♪のりまきペラパリおんど、他\n♪ぎゅーっはかせ\n♪のりまきペラパリおんど",
       "isSpecialEpisode": false,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20261211",
       "rerunOfBroadcastID": null
@@ -3504,11 +3554,21 @@
       "id": "broadcast-2026-12-10",
       "date": "2026-12-10T00:00:00Z",
       "title": "",
-      "performerNames": [],
-      "songTitles": [
-        "げんこつやまのたぬきさん"
+      "performerNames": [
+        "まや姉",
+        "ゆういちろう兄",
+        "アン姉",
+        "ファンターネ!",
+        "和夢兄"
       ],
-      "resultNote": "お友達と一緒に♪げんこつやまのたぬきさん、なんだっけ?!、しりたガエルのけけちゃま、他\n♪げんこつやまのたぬきさん",
+      "songTitles": [
+        "げんこつやまのたぬきさん",
+        "おはなしゆびさん",
+        "ひらいたひらいた",
+        "すごいぞ!じゃがいも(再",
+        "きんらきらぽん"
+      ],
+      "resultNote": "本放送 → 管理人のTweet Now!\n♪げんこつやまのたぬきさん\n♪おはなしゆびさん\n♪ひらいたひらいた\n♪すごいぞ!じゃがいも(再\n♪きんらきらぽん\n●歌コーナー:♪げんこつやまのたぬきさん(Y♪M♪WJ) @新スタジオ\n●ファンターネ!:くっつき虫と呼ばれている植物の種の回(仮題)\n●歌コーナー:♪すごいぞ!じゃがいも(再 2026/12/07(月))\n●なんだっけ?!:駅まで遅れちゃうと自転車に乗ってきた和夢兄、アレを被るのを忘れてきた\n●しりたガエルのけけちゃま:けけちゃま ※ MWJは計30人のお友達と座って\n●パジャマでおじゃま:女の子 ●インターミッション:えぞしか New",
       "isSpecialEpisode": false,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20261210",
       "rerunOfBroadcastID": null
@@ -3529,7 +3589,7 @@
         "すごいぞ!じゃがいも(再",
         "きんらきらぽん"
       ],
-      "resultNote": "→ 管理人のTweet Now!\n♪ヒューララブンブン!\n♪すごいぞ!じゃがいも(再\n♪きんらきらぽん\n●歌コーナー:♪ヒューララブンブン!(Y♪M♪WJ ルチータ♪) @新スタジオ ※ 30人のお友達と立って\n●歌コーナー:♪すごいぞ!じゃがいも(再 2026/12/07(月))\n●おえかきクレッピー:クレッピー(M) YWJは大勢のお友達と座って\n●はみがきじょうずかな:男の子",
+      "resultNote": "→ 管理人のTweet\n♪ヒューララブンブン!\n♪すごいぞ!じゃがいも(再\n♪きんらきらぽん\n●歌コーナー:♪ヒューララブンブン!(Y♪M♪WJ ルチータ♪) @新スタジオ ※ 30人のお友達と立って\n●歌コーナー:♪すごいぞ!じゃがいも(再 2026/12/07(月))\n●おえかきクレッピー:クレッピー(M) YWJは大勢のお友達と座って\n●はみがきじょうずかな:男の子",
       "isSpecialEpisode": false,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20261209",
       "rerunOfBroadcastID": null
