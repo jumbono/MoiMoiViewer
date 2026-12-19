@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:06:14Z",
+  "generatedAt": "2026-12-19T00:02:29Z",
   "performers": [
     {
       "id": "hanadayuuichirou",
@@ -3398,6 +3398,28 @@
   ],
   "broadcasts": [
     {
+      "id": "broadcast-2026-12-25",
+      "date": "2026-12-25T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [],
+      "resultNote": "本放送 冬特集2",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261225",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2026-12-24",
+      "date": "2026-12-24T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [],
+      "resultNote": "本放送 冬特集1",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261224",
+      "rerunOfBroadcastID": null
+    },
+    {
       "id": "broadcast-2026-12-23",
       "date": "2026-12-23T00:00:00Z",
       "title": "",
@@ -3530,8 +3552,16 @@
       "date": "2026-12-12T00:00:00Z",
       "title": "",
       "performerNames": [],
-      "songTitles": [],
-      "resultNote": "本放送 [かずアン NHK高松放送局から 3回目収録]",
+      "songTitles": [
+        "ファンファンおふろタイム",
+        "やころ",
+        "ルチータ",
+        "こねこのパンやさん(再",
+        "コロッケこれっきゃない!",
+        "ぼくときみ(再",
+        "ふたりはなかよし"
+      ],
+      "resultNote": "本放送 [かずアン NHK高松放送局から 3回目収録] → 管理人のTweet Now!\n♪ファンファンおふろタイム\n♪やころ\n♪ルチータ\n♪こねこのパンやさん(再\n♪コロッケこれっきゃない!\n♪ぼくときみ(再\n♪ふたりはなかよし\n●ご当地紹介:香川で昔から作れているお菓子・和三盆の映像 @サクラートたどつ\n●今日はどんな歌かな?ファンターネ! 〜 ♪ファンファンおふろタイム みもも♪ やころ♪ ルチータ\n●歌コーナー:♪こねこのパンやさん(再 2024/05/16(木)) ♪コロッケこれっきゃない!\n●インターミッション:なまけもの New",
       "isSpecialEpisode": false,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20261212",
       "rerunOfBroadcastID": null
@@ -3552,7 +3582,7 @@
         "すごいぞ!じゃがいも(再",
         "きんらきらぽん"
       ],
-      "resultNote": "本放送 → 管理人のTweet Now!\n♪ぎゅーっはかせ\n♪すごいぞ!じゃがいも(再\n♪きんらきらぽん\n●歌コーナー:♪ぎゅーっはかせ(Y♪M♪WJ) @新スタジオ\n●ファンターネ!:あーぷんの電車ごっこの回(仮題) 再(2026/01/13(火))\n●歌コーナー:♪すごいぞ!じゃがいも(再 2026/12/07(月))\n●ファンキーマーキーチャンネル:女の子 チョコレートをトッピングします。\n●ドン!ドン!おかたづけ:女の子 ●インターミッション:とむそんがぜる New",
+      "resultNote": "本放送 → 管理人のTweet\n♪ぎゅーっはかせ\n♪すごいぞ!じゃがいも(再\n♪きんらきらぽん\n●歌コーナー:♪ぎゅーっはかせ(Y♪M♪WJ) @新スタジオ\n●ファンターネ!:あーぷんの電車ごっこの回(仮題) 再(2026/01/13(火))\n●歌コーナー:♪すごいぞ!じゃがいも(再 2026/12/07(月))\n●ファンキーマーキーチャンネル:女の子 チョコレートをトッピングします。\n●ドン!ドン!おかたづけ:女の子 ●インターミッション:とむそんがぜる New",
       "isSpecialEpisode": false,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20261211",
       "rerunOfBroadcastID": null
