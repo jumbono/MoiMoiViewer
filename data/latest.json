@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:31:08Z",
+  "generatedAt": "2026-12-23T00:56:23Z",
   "performers": [
     {
       "id": "hanadayuuichirou",
@@ -3398,6 +3398,30 @@
   ],
   "broadcasts": [
     {
+      "id": "broadcast-2026-12-29",
+      "date": "2026-12-29T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [
+        "いとまき"
+      ],
+      "resultNote": "お友達と一緒に♪いとまき、さすらいのポーズマン、からだ☆ダンダン、他\n♪いとまき",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261229",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2026-12-26",
+      "date": "2026-12-26T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [],
+      "resultNote": "本放送 みんなでいっしょ!お外でいっぱい遊んだ思い出を振り返るよ。おじいちゃんおばあちゃんといっしょ、他",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261226",
+      "rerunOfBroadcastID": null
+    },
+    {
       "id": "broadcast-2026-12-25",
       "date": "2026-12-25T00:00:00Z",
       "title": "",
@@ -3512,11 +3536,19 @@
       "id": "broadcast-2026-12-16",
       "date": "2026-12-16T00:00:00Z",
       "title": "",
-      "performerNames": [],
-      "songTitles": [
-        "おはよう!"
+      "performerNames": [
+        "まや姉",
+        "ゆういちろう兄",
+        "アン姉",
+        "ファンターネ!",
+        "和夢兄"
       ],
-      "resultNote": "本放送 お友達と一緒に♪おはよう!、おえかきクレッピー、からだ☆ダンダン、他\n♪おはよう!",
+      "songTitles": [
+        "おはよう!",
+        "ゆきふるるん(再",
+        "きんらきらぽん"
+      ],
+      "resultNote": "本放送 → 管理人のTweet Now!\n♪おはよう!\n♪ゆきふるるん(再\n♪きんらきらぽん\n●歌コーナー:♪おはよう!(Y♪M♪WJ) @新スタジオ\n●ファンターネ!:港の広場を大掃除の回(仮題) 再(2025/12/05(金))\n●歌コーナー:♪ゆきふるるん(再 2026/12/11(金))\n●おえかきクレッピー(ロケ):クレッピー(W) @どこかの場所\n●はみがきじょうずかな:女の子 ●インターミッション:こあら 再(2025/08/21(木))",
       "isSpecialEpisode": false,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20261216",
       "rerunOfBroadcastID": null
@@ -3539,7 +3571,7 @@
         "ゆきふるるん(再",
         "きんらきらぽん"
       ],
-      "resultNote": "本放送 → 管理人のTweet Now!\n♪グーチョキパーでなにつくろう\n♪おふろのおゆさん\n♪あっちっちのフライパン(再\n♪ゆきふるるん(再\n♪きんらきらぽん\n●歌コーナー:♪グーチョキパーでなにつくろう(Y♪M♪WJ) @新スタジオ\n●ファンターネ!:汚れたマントを脱ぎたくないあーぷんの回(仮題)\n●歌コーナー:♪ゆきふるるん(再 2026/12/11(金))\n●さすらえ!ポーズマン(ロケ):ポーズマン(W) @香川県の金剛禅総本山少林寺\n●てーを!:男の子 ●インターミッション:しろいわやぎ New",
+      "resultNote": "本放送 → 管理人のTweet\n♪グーチョキパーでなにつくろう\n♪おふろのおゆさん\n♪あっちっちのフライパン(再\n♪ゆきふるるん(再\n♪きんらきらぽん\n●歌コーナー:♪グーチョキパーでなにつくろう(Y♪M♪WJ) @新スタジオ\n●ファンターネ!:汚れたマントを脱ぎたくないあーぷんの回(仮題)\n●歌コーナー:♪ゆきふるるん(再 2026/12/11(金))\n●さすらえ!ポーズマン(ロケ):ポーズマン(W) @香川県の金剛禅総本山少林寺\n●てーを!:男の子 ●インターミッション:しろいわやぎ New",
       "isSpecialEpisode": false,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20261215",
       "rerunOfBroadcastID": null
