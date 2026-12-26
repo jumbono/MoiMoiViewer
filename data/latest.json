@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:00:34Z",
+  "generatedAt": "2026-12-26T00:47:56Z",
   "performers": [
     {
       "id": "hanadayuuichirou",
@@ -3398,6 +3398,30 @@
   ],
   "broadcasts": [
     {
+      "id": "broadcast-2026-12-31",
+      "date": "2026-12-31T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [],
+      "resultNote": "8:10〜8:40 おかあさんといっしょ「うたのリクエスト 冬スペシャル」",
+      "isSpecialEpisode": true,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261231",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2026-12-30",
+      "date": "2026-12-30T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [
+        "ヒューララブンブン!"
+      ],
+      "resultNote": "お友達と一緒に♪ヒューララブンブン!、おえかきクレッピー、からだ☆ダンダン、他\n♪ヒューララブンブン!",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261230",
+      "rerunOfBroadcastID": null
+    },
+    {
       "id": "broadcast-2026-12-29",
       "date": "2026-12-29T00:00:00Z",
       "title": "",
@@ -3497,9 +3521,21 @@
       "id": "broadcast-2026-12-19",
       "date": "2026-12-19T00:00:00Z",
       "title": "",
-      "performerNames": [],
-      "songTitles": [],
-      "resultNote": "本放送 札幌ファミコン",
+      "performerNames": [
+        "まや姉",
+        "ゆういちろう兄",
+        "アン姉",
+        "ファンターネ!",
+        "和夢兄",
+        "誠兄"
+      ],
+      "songTitles": [
+        "オーバチュア",
+        "ちきゅうのこども",
+        "ブーツをはいたぞうさん",
+        "きんらきらぽん"
+      ],
+      "resultNote": "本放送 札幌ファミコン → 管理人のTweet Now!\n♪オーバチュア\n♪ちきゅうのこども\n♪ブーツをはいたぞうさん\n♪きんらきらぽん\n●YMWJ、ファネ挨拶\n●和夢とアンジェの新体操&ダンスショー New\n●体操前の準備を促すトーク JW\n●からだ☆ダンダン JW",
       "isSpecialEpisode": true,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20261219",
       "rerunOfBroadcastID": null
@@ -3520,7 +3556,7 @@
         "ゆきふるるん(再",
         "きんらきらぽん"
       ],
-      "resultNote": "本放送 → 管理人のTweet Now!\n♪あら\n♪ゆきふるるん(再\n♪きんらきらぽん\n●歌コーナー:♪あら どこだ(Y♪M♪WJ) @新スタジオ\n●ファンターネ!:蟻さんに変身してクッキーの籠を取りにいくの回(仮題)\n●歌コーナー:♪ゆきふるるん(再 2026/12/11(金))\n●ファンキーマーキーチャンネル:男の子 お絵描きをします。\n●ドン!ドン!おかたづけ:男の子 <!-- ゆうせい 3歳 白身ごろの紺色長袖(胸に Joy is surprisingly close",
+      "resultNote": "本放送 → 管理人のTweet\n♪あら\n♪ゆきふるるん(再\n♪きんらきらぽん\n●歌コーナー:♪あら どこだ(Y♪M♪WJ) @新スタジオ\n●ファンターネ!:蟻さんに変身してクッキーの籠を取りにいくの回(仮題)\n●歌コーナー:♪ゆきふるるん(再 2026/12/11(金))\n●ファンキーマーキーチャンネル:男の子 お絵描きをします。\n●ドン!ドン!おかたづけ:男の子 <!-- ゆうせい 3歳 白身ごろの紺色長袖(胸に Joy is surprisingly close",
       "isSpecialEpisode": false,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20261218",
       "rerunOfBroadcastID": null
