@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:47:56Z",
+  "generatedAt": "2026-12-27T00:17:49Z",
   "performers": [
     {
       "id": "hanadayuuichirou",
@@ -3403,10 +3403,10 @@
       "title": "",
       "performerNames": [],
       "songTitles": [],
-      "resultNote": "8:10〜8:40 おかあさんといっしょ「うたのリクエスト 冬スペシャル」",
+      "resultNote": "8:10〜8:40 おかあさんといっしょ「うたのリクエスト 冬スペシャル」 再(2024/01/29(月))",
       "isSpecialEpisode": true,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20261231",
-      "rerunOfBroadcastID": null
+      "rerunOfBroadcastID": "broadcast-2024-01-29"
     },
     {
       "id": "broadcast-2026-12-30",
@@ -3432,6 +3432,19 @@
       "resultNote": "お友達と一緒に♪いとまき、さすらいのポーズマン、からだ☆ダンダン、他\n♪いとまき",
       "isSpecialEpisode": false,
       "sourceURLString": "http://moi-moi.jp/index.html#b_20261229",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2026-12-28",
+      "date": "2026-12-28T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [
+        "ねこ"
+      ],
+      "resultNote": "お友達と一緒に♪ねこ ときどき ライオン、ファンファンコロリンパ、からだ☆ダンダン、他\n♪ねこ",
+      "isSpecialEpisode": false,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20261228",
       "rerunOfBroadcastID": null
     },
     {
