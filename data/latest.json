@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:45:44Z",
+  "generatedAt": "2027-01-02T01:47:44Z",
   "performers": [
     {
       "id": "hanadayuuichirou",
@@ -3397,6 +3397,39 @@
     }
   ],
   "broadcasts": [
+    {
+      "id": "broadcast-2027-01-23",
+      "date": "2027-01-23T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [],
+      "resultNote": "本放送 大阪ファミコン",
+      "isSpecialEpisode": true,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20270123",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2027-01-09",
+      "date": "2027-01-09T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [],
+      "resultNote": "本放送 岐阜ファミコン",
+      "isSpecialEpisode": true,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20270109",
+      "rerunOfBroadcastID": null
+    },
+    {
+      "id": "broadcast-2027-01-01",
+      "date": "2027-01-01T00:00:00Z",
+      "title": "",
+      "performerNames": [],
+      "songTitles": [],
+      "resultNote": "NHK Eテレ 9:00〜10:00 スペシャルステージ2026 〜ゆめのとびら〜 放送",
+      "isSpecialEpisode": true,
+      "sourceURLString": "http://moi-moi.jp/index.html#b_20270101",
+      "rerunOfBroadcastID": null
+    },
     {
       "id": "broadcast-2026-12-31",
       "date": "2026-12-31T00:00:00Z",
